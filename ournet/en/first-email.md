@@ -56,16 +56,16 @@ I intend to keep the timeline light and chill. Sole is graduating at the end of 
 
 Unfortunately, there are a couple of festivals that have a submission deadline at the end of June. I would love to propose the workshop, so it would be great and super useful if we can start a discussion before then.
 
-What about a 1h intro videocall next week? Please, fill out [this form](https://framadate.org/iocSP5C5KhZYljjm) to find the right time (NOTE: dates and times are CEST).
+What about a 1h intro videocall next week? Please, fill out <span title='Link redacted because it is no longer active.'>this form</span> to find the right time (NOTE: dates and times are CEST).
 
-(Wing: I created [a Signal group](https://signal.group/#CjQKIJIMyJkJhqj-KyS0obziBYs2s2kPJ42-mcbnWRqtRoVMEhAjlbUPPW5dGvSE7GzThNAo), you’re welcome to join)
+(Wing: I created a Signal group, you’re welcome to join)
 
 Thanks a lot for your interest and for your time! We’ll do awesome things together! ❤️🚀
 
 Best,
 Tommi
 
-[Scambi Festival]: https://scambi.org
+[Scambi Festival]: https://scambi.org/en/
 [Master of Arts in Graphic Design]: https://www.eka-gd-ma.ee/
 [Wing]: https://wingpang.com/
 [my bachelor thesis]: https://tommi.space/csss/

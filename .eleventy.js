@@ -1,12 +1,10 @@
-import { readFileSync, existsSync } from 'node:fs';
-import path from 'node:path';
-import { EleventyRenderPlugin, InputPathToUrlTransformPlugin, IdAttributePlugin } from 'npm:@11ty/eleventy';
-import { eleventyImageTransformPlugin } from 'npm:@11ty/eleventy-img';
-import markdownIt from 'npm:markdown-it';
-import miniHtml from 'npm:html-minifier-next';
+import { EleventyRenderPlugin, InputPathToUrlTransformPlugin, IdAttributePlugin } from '@11ty/eleventy';
+import { eleventyImageTransformPlugin } from '@11ty/eleventy-img';
+import markdownIt from 'markdown-it';
+import miniHtml from 'html-minifier-next';
 import { load as loadYaml } from 'js-yaml';
 import { parse as csvParse } from 'csv-parse/sync';
-import validateHtml from 'npm:@saiballo/eleventy-plugin-validate-html'
+import validateHtml from '@saiballo/eleventy-plugin-validate-html'
 
 const md = markdownIt({
 	html: true,

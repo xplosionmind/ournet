@@ -3,12 +3,14 @@
   url: https://g8genova.it/
   location: Giardini Luzzati, Genova
   country: Italy
+  image: /assets/ournet-genova-rtt.jpg
 
 - title: 'DWeb Camp: Root Systems'
   date: 2026-07-10T14:00:00+02:00
   url: https://dwebcamp.org
   location: Alte Hölle
   country: Germany
+  image: /assets/ournet-dwebcamp2026.jpg
 
 - title: Hyperlink
   date: 2026-06-06T12:00:00+02:00
